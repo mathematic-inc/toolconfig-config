@@ -2,7 +2,7 @@
 
 The shared [ToolConfig](https://github.com/mathematic-inc/toolconfig) policy for
 the repositories of mathematic-inc. It needs ToolConfig 2026.11.6 or newer, hk
-2.13.0 or newer and Git.
+2.14.0 or newer and Git.
 
 The policy is one profile, `profiles/org/.toolconfig.pkl`. It holds the settings
 that ToolConfig writes for the tools of mathematic-inc repositories. It also
