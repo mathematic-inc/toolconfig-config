@@ -1,10 +1,10 @@
 // ToolConfig writes this file to `.hk/org.pkl` from `hk/org.pkl` in
 // mathematic-inc/toolconfig-config. Make changes in that repository.
-amends "package://github.com/jdx/hk/releases/download/v2.13.0/hk@2.13.0#/Config.pkl"
+amends "package://github.com/jdx/hk/releases/download/v2.14.0/hk@2.14.0#/Config.pkl"
 
-import "package://github.com/jdx/hk/releases/download/v2.13.0/hk@2.13.0#/Builtins.pkl"
+import "package://github.com/jdx/hk/releases/download/v2.14.0/hk@2.14.0#/Builtins.pkl"
 
-min_hk_version = "2.13.0"
+min_hk_version = "2.14.0"
 hide_warnings = List("missing-profiles")
 exclude =
   List(
